@@ -1,0 +1,14 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+.btn-hover:hover {
+  background-color: #111;
+  color: #fff;
+  transition: 0.3s;
+}
